@@ -1,31 +1,38 @@
-import tkinter as tk
+# Secure Lock Screen Application
 
-PASSWORD = "292929"
+##  Overview
+The Secure Lock Screen is a desktop application built using Python and Tkinter that simulates a basic screen lock mechanism.  
+It restricts access to the system by running in full-screen mode and requires a password to unlock.
 
-def check_password():
-    if entry.get() == PASSWORD:
-        root.destroy()
-    else:
-        entry.delete(0, tk.END)
+This project demonstrates GUI development, input validation, and simple security implementation using Python.
 
-def allow_only_numbers(event):
-    if event.char.isdigit() or event.keysym == "BackSpace":
-        return
-    return "break"   # block other keys
+---
 
-root = tk.Tk()
-root.attributes("-fullscreen", True)
-root.title("Secure Lock Screen")
+##  Key Features
+- Full-screen lock interface for restricted access  
+- Password-based authentication system  
+- Numeric-only input validation  
+- Clean and user-friendly UI  
+- Immediate unlock on correct password  
 
-label = tk.Label(root, text="Enter Password to Unlock", font=("Arial", 30))
-label.pack(pady=50)
+---
 
-entry = tk.Entry(root, show="*", font=("Arial", 25))
-entry.pack(pady=20)
+##  Tech Stack
+- **Language:** Python  
+- **Library:** Tkinter (built-in GUI library)  
 
-entry.bind("<KeyPress>", allow_only_numbers)
+---
 
-button = tk.Button(root, text="Unlock", command=check_password, font=("Arial", 20))
-button.pack(pady=20)
+##  Authentication
+- Default Password: `292929`  
+- Password is validated in real-time when user clicks unlock  
 
-root.mainloop()
+---
+
+##  Installation & Execution
+
+### Prerequisites
+- Python 3.x installed on your system  
+
+### Steps to Run
+1. Clone the repository:
